@@ -1,0 +1,176 @@
+﻿[
+    {
+        "id":  "news-1",
+        "image":  "images/Apr_KeoKera.png",
+        "title":  "4 Tháng 4 : Drama kẹo rau củ Kera",
+        "text":  "Cơ quan cảnh sát điều tra (Bộ Công an) đã khởi tố vụ án, khởi tố bị can đối với 5 người về các tội Sản xuất hàng giả là thực phẩm và Lừa dối khách hàng. Trong đó có Nguyễn Thúc Thùy Tiên và Quang Linh Vlogs. Thông tin trên ngay lập tức gây sốc cho Cư Dân Mạng. Có người đã bỏ ăn rau hằng ngày để ăn kẹo Kera và ngớ người ra, người thì tin tưởng vào uy tín của 2 KOLs và mua. Tất cả đã bị lừa, nhưng đây cũng là bài học cảnh tỉnh cho mọi người hãy luôn đặt nghi vấn và là người tiêu dùng thông thái. "
+    },
+    {
+        "id":  "news-2",
+        "image":  "images/Apr_ThueTrump.png",
+        "title":  "2 Tháng 4 : Trump áp thuế VN lên đến 46%",
+        "text":  "Đầu tháng 4 nhưng không phải cá tháng Tư. TT Hoa Kỳ Donald Trump đã áp thuế đối ứng lên hàng hóa Việt Nam xuất khẩu sang Mỹ. Đây là đòn đánh mạnh của Trump vào Việt Nam - quốc gia có thặng dư thương mại lên đến 90% với Hoa Kỳ. Rất may chúng ta đã không bị động, ngày 4/4 ngay sau đó là cuộc điện đàm của TBT nước ta với ông Trump để bắt đầu động thái đàm phán. Con số này sau đó đã giảm xuống 20% vào ngày 1/8 và đây là mức chấp nhận được so với các quốc gia khác. Tuy nhiên đây vẫn là đòn đánh mạnh vào mục tiêu tăng trưởng 2 con số của chúng ta trong năm nay"
+    },
+    {
+        "id":  "news-3",
+        "image":  "images/Aug_KhoichieuMuado.jpg",
+        "title":  "22 Tháng 8 : Mưa đỏ khởi chiếu",
+        "text":  "Bộ phim đã thành công tái hiện sự khốc liệt và bi tráng của cuộc chiến 81 ngày đêm ở thành cổ Quảng Trị, chạm tới cảm xúc của khán giả và khơi dậy lòng yêu nước cũng như khát vọng cống hiến cho non sông. Ra rạp ngay trước đợt kỷ niệm A80 và lập tức trở thành cơn sốt phòng vé và sau đó trở thành phim ăn khách nhất lịch sử Việt Nam với doanh thu hơn 715 tỷ VND. Bộ phim thực sự rất chạm, từng chi tiết và cách thể hiện đều vô cùng tinh tế pha chút dí dỏm. Tình yêu, tình đồng chí, tình cảm cho quê hương đất nước được truyền tải xuyên suốt bộ phim."
+    },
+    {
+        "id":  "news-4",
+        "image":  "images/Aug_Truongbancuudan.jpg",
+        "title":  "8 Tháng 8 : Trưởng bản dũng cảm cứu dân trong mưa lũ",
+        "text":  "Hành động quả cảm và đầy trách nhiệm của Trưởng bản 26 tuổi, Mùa A Thi trong tình thế cấp bách nguy nan, khi mưa lũ đổ về... đã góp phần cứu sống 90 người dân bản Háng Pu Xi, xã Xa Dung (tỉnh Điện Biên). Anh thực sự giống như siêu anh hùng bước ra từ chuyện tranh. Anh đã phát huy tốt truyền thống tương thân tương ái, tinh thần trách nhiệm vì dân của cán bộ. Hành động dũng cảm quyết đoán và trách nhiệm của anh cần được nhân rộng cho tất cả mọi người, dù trong hoàn cảnh nào cũng cố gắng tìm cách giải quyết và không bỏ cuộc."
+    },
+    {
+        "id":  "news-5",
+        "image":  "images/Dec_BemacHNTW15.jpg",
+        "title":  "23 Tháng 12 : Bế mạc Hội nghị TW 15",
+        "text":  "Hội nghị Trung ương lần thứ 15 tập trung giải quyết ba nội dung lớn, quan trọng. Thứ nhất, nhóm vấn đề về công tác nhân sự Đại hội XIV của Đảng. Thứ hai, nhóm vấn đề về Dự thảo nội dung các Văn kiện trình Đại hội XIV của Đảng. Thứ ba, các công việc để tổ chức Đại hội lần thứ XIV của Đảng. Cả ba việc đều quan trọng như nhau. Mong các bác luôn giữ gìn sức khỏe để tiếp tục lèo lái Việt Nam trên trường quốc tế với những thử thách khó khăn ngày càng nhiều."
+    },
+    {
+        "id":  "news-6",
+        "image":  "images/Dec_OnhiemKhongkhi.jpg",
+        "title":  "7 Tháng 12 : Hà Nội Ô nhiễm không khí nhất Thế giới",
+        "text":  "Tối 7/12, bầu trời Hà Nội phủ một lớp mờ đục kéo dài suốt nhiều giờ, khi các hệ thống quan trắc ghi nhận nồng độ bụi mịn PM2.5 tăng vọt. Đây là ngưỡng có thể gây tác động tức thì đến sức khỏe, đặc biệt với trẻ nhỏ, người già và người có bệnh nền hô hấp. Cơ quan chức năng khuyến cáo người dân hạn chế hoạt động ngoài trời, đặc biệt vào sáng sớm và buổi tối; sử dụng khẩu trang đạt chuẩn lọc bụi mịn; và theo dõi chất lượng không khí thường xuyên để có biện pháp bảo vệ sức khỏe phù hợp"
+    },
+    {
+        "id":  "news-7",
+        "image":  "images/Dec_seagames33.png",
+        "title":  "18 Tháng 12 : U22 Việt Nam dành vàng Seagames 33 ",
+        "text":  "Lại là đất Thái. Chúng ta với đội hình u22 quay lại đây sau khi đầu năm Đội tuyển quốc gia lên ngôi tại AFF Cup. Bị dẫn trước 2 bàn trong hiệp 1 với tâm lý xuống thấp những tưởng chúng ta sẽ chịu trận trước bầy Voi chiến trẻ. Nhưng không, chúng ta như bừng tỉnh sau giờ giải lao và xuất sắc gỡ hòa 2-2 đưa trận đấu vào hiệp phụ. Ở đây bản lĩnh một lần nữa lên tiếng khi Thanh Nhàn ghi bàn ấn định tỷ số 3-2. Chúng ta lại một lần nữa gieo sầu cho người Thái. Sau giải đấu này là VCK U23 Châu Á 2026, liệu lứa cầu thủ này có làm được những gì như lứa Tuần Châu cát trắng năm nào làm được không ? Hãy chờ xem"
+    },
+    {
+        "id":  "news-8",
+        "image":  "images/Feb_babythreee.png",
+        "title":  "16 Tháng 2 : Tranh cãi Baby Three có phải thú chơi lãng phí?",
+        "text":  "Từ đầu 2025, nhu cầu buôn bán, trao đổi món đồ chơi này sôi nổi trên hàng trăm hội nhóm Facebook. Tuy nhiên cơn sốt Baby Three cũng gây tranh cãi trên mạng xã hội. Nhóm hưởng ứng cho rằng mua búp bê là sở thích cá nhân, nhất là người tự chủ tài chính. Ở phía ngược lại, một số người lập luận việc chi tiền cho đồ chơi là phù phiếm, bởi tình hình kinh tế bất ổn, thất nghiệp tăng, học cách tích góp, dự phòng cho tương lai là cần thiết."
+    },
+    {
+        "id":  "news-9",
+        "image":  "images/Feb_quanlydaythem.png",
+        "title":  "14 Tháng 2 : Chính thức quản lý dạy thêm, học thêm",
+        "text":  "Thông tư 29 được ban hành có nhiều điểm mới. Trong đó quy định cụ thể chỉ có 3 đối tượng được dạy thêm, học thêm trong trường bao gồm: học sinh chưa đạt; bồi dưỡng học sinh giỏi; học sinh cuối cấp tự nguyện ôn thi. Việc dạy thêm, học thêm trong nhà trường này sẽ không được thu phí. Tổ chức, cá nhân muốn dạy thêm ngoài trường có thu tiền phải đăng ký kinh doanh. Giáo viên không được thu tiền dạy thêm với học sinh chính khóa của mình. Những quy định mới của Thông tư 29 đã nhận được nhiều ý kiến chia sẻ từ phía cư dân mạng, trong đó phần đa bày tỏ sự đồng tình ủng hộ."
+    },
+    {
+        "id":  "news-10",
+        "image":  "images/Jan_affcup.png",
+        "title":  "5 Tháng 1 : Đội tuyển Việt Nam lên ngôi vô địch AFF Cup 2024.",
+        "text":  "Thắng 3-2 Người Thái trên chính đất của họ. ĐTQG Việt Nam ngạo nghễ lên ngôi vô địch, trở thành nhà vua của bóng đá ĐNA sau thời gian chìm sâu khủng hoảng hậu Thầy Park. Cú sút từ từ tà tà của Hai Long chấm dứt hi vọng mong manh của người Thái. Xuân Son chấn thương sớm nhưng chúng ta không hề nao núng, Supachoke no fairplay ta cũng kệ. Đó là bản lĩnh của nhà vô địch !"
+    },
+    {
+        "id":  "news-11",
+        "image":  "images/Jan_mucphat.jpg",
+        "title":  "1 Tháng 1 : Tăng mức phạt vi phạm giao thông",
+        "text":  "Mở đầu 2025 là việc tăng mức phạt vi phạm giao thông đường bộ. Phạt tiền lên đến 10 triệu đồng cho xe máy và 50 triệu đồng cho xe ô tô, đồng thời khen thưởng cho người phản ánh lỗi vi phạm giao thông. Từ hồi có luật này mọi người đi bình tĩnh hẳn, ra đường hiếm thấy ai dám vượt đèn đỏ. Nhìn lại thì đây là chủ trương rất đúng đắn giúp giảm TNGT và giảm ùn tắc giao thông. Có thể nói đây là quyết định mang tính lịch sử !"
+    },
+    {
+        "id":  "news-12",
+        "image":  "images/Jan_vtc_dungphatsong.png",
+        "title":  "15 Tháng 1 : VTC ngừng phát sóng",
+        "text":  "Cũng vào đầu năm 2025. Theo chủ trương của chính phủ về việc tái cơ cấu, tinh gọn bộ máy truyền thông. Đài VTC đã chính thức ngừng phát sóng từ 0h ngày 15/1/2025. Đánh dấu sự kết thúc hành trình 20 năm của VTC, một đài truyền hình KTS tiên phong. Mong rằng anh chị MC, Phóng viên, BTV đều đã ổn định lại được cuộc sống và công việc. "
+    },
+    {
+        "id":  "news-13",
+        "image":  "images/Jul_5bicanbachmai.jpeg",
+        "title":  "7 Tháng 7 : 5 người bị khởi tố trong vụ Bệnh viện Bạch Mai 2 và Việt Đức 2",
+        "text":  "Bộ Công an đã khởi tố 5 người liên quan dự án Bệnh viện Bạch Mai 2 và Việt Đức 2, sau kết luận thanh tra về các vi phạm nghiêm trọng trong đấu thầu, có dấu hiệu gây lãng phí hơn 1.253 tỷ đồng. Theo Thanh tra Chính phủ, hiện tượng “lãng phí” tại 2 dự án diễn ra rất phổ biến, dưới nhiều dạng thức khác nhau gồm cả vật chất và phi vật chất; từ đó, gây ra nhiều hệ lụy đặc biệt nghiêm trọng như suy giảm nguồn lực, tăng gánh nặng chi phí do quản lý, sử dụng tài sản công không hiệu quả, lãng phí cơ hội khám chữa bệnh của nhân dân."
+    },
+    {
+        "id":  "news-14",
+        "image":  "images/Jul_mebebap.jpg",
+        "title":  "24 Tháng 7 : Mẹ bé Bắp trải lòng sau công bố của công an về vụ tiền từ thiện",
+        "text":  "Mẹ bé Bắp chia sẻ, chị phải chạy tới, chạy lui chuẩn bị các loại hồ sơ, giấy tờ theo yêu cầu của cơ quan chức năng. Khi được ủng hộ, chị đã sử dụng toàn bộ số tiền trên để chi trả viện phí và các chi phí trong quá trình điều trị cho con, không sử dụng vào việc khác. Do đó, hành vi của chị Hòa không cấu thành tội phạm. Hành trình chị Hòa cùng bé Bắp chiến đấu với căn bệnh hiểm nghèo đã nhận được sự quan tâm đặc biệt của cộng đồng mạng. Bé Bắp đã qua đời vào tháng 4/2025 nhưng lùm xùm về việc chị Hòa sử dụng hơn 16 tỷ đồng tiền từ thiện ra sao, vẫn nhận được sự quan tâm của dư luận trong suốt thời điểm đó. "
+    },
+    {
+        "id":  "news-15",
+        "image":  "images/Jul_tauvinhxanh.png",
+        "title":  "19 Tháng 7 : chìm tàu du lịch Vịnh Xanh 58",
+        "text":  "Tàu du lịch Vịnh Xanh 58 bị lật trên vịnh Hạ Long do giông lốc, khiến 35 người thiệt mạng, 4 người còn mất tích. Lực lượng cứu hộ huy động hàng trăm người, xuyên đêm tìm kiếm trong điều kiện thời tiết khắc nghiệt. Vào lúc 12h55 ngày 19/7, tàu Vịnh Xanh 58 chở 49 người gồm 46 du khách và 3 thuyền viên tham quan tuyến 2 trên vịnh Hạ Long (bao gồm hang Sửng Sốt - đảo Ti Tốp). Đến 13h30 cùng ngày, tàu gặp giông gió mạnh và sau đó bị lật úp. Một số hành khách kịp mặc áo phao và nhảy xuống biển. Tuy nhiên, phần lớn bị mắc kẹt trong cabin hoặc khoang máy dẫn tới sự việc đau lòng.  "
+    },
+    {
+        "id":  "news-16",
+        "image":  "images/Jun_dekho.jpg",
+        "title":  "28 Tháng 6 : Thi tốt nghiệp THPT 2025: Đề thi một số môn 'quá khó' ",
+        "text":  "Nhiều ý kiến cho rằng độ khó trong đề thi toán, tiếng Anh như kỳ thi tốt nghiệp THPT năm nay là tương đối khó hiểu bởi đây là năm đầu tiên đổi mới, lẽ ra không nên gây sốc cho HS, cho GV và cho dư luận xã hội. Hơn nữa, nhiều ý kiến cũng chỉ ra rằng, chất lượng dạy học, đặc biệt với môn ngoại ngữ của chúng ta còn chưa đồng đều, không phải chỉ chênh lệch giữa các vùng miền mà ngay ở Hà Nội, TP.HCM nội thành và ngoại thành cũng đã có điều kiện rất khác nhau. Đề thi như vậy sẽ phù hợp nếu HS ở những lứa đã đi trọn vẹn 10 - 12 năm theo chương trình mới. "
+    },
+    {
+        "id":  "news-17",
+        "image":  "images/Jun_Sapnhaptinh.png",
+        "title":  "12 Tháng 6 : Quốc hội chính thức thông qua nghị quyết cả nước có 34 tỉnh, thành phố",
+        "text":  "Kể từ ngày Nghị quyết này có hiệu lực thi hành, cả nước có 34 đơn vị hành chính cấp tỉnh, gồm 28 tỉnh và 6 thành phố; trong đó có 19 tỉnh và 4 thành phố hình thành sau sắp xếp quy định tại nghị quyết này và 11 tỉnh, thành phố không thực hiện sắp xếp là các tỉnh: Cao Bằng, Điện Biên, Hà Tĩnh, Lai Châu, Lạng Sơn, Nghệ An, Quảng Ninh, Thanh Hoá, Sơn La và thành phố Hà Nội, thành phố Huế. Các cơ quan theo thẩm quyền khẩn trương thực hiện các công tác chuẩn bị cần thiết bảo đảm để chính quyền địa phương ở các tỉnh, thành phố hình thành sau sắp xếp chính thức hoạt động từ ngày 1/7/2025."
+    },
+    {
+        "id":  "news-18",
+        "image":  "images/Jun_thue.png",
+        "title":  "1 Tháng 6 : Hộ kinh doanh nộp thuế ra sao khi bỏ thuế khoán?",
+        "text":  "Từ 1/6, khoảng 37.000 hộ có doanh thu trên 1 tỷ đồng mỗi năm thuộc một số ngành nghề (ăn uống, khách sạn, bán lẻ, vận tải hành khách, thẩm mỹ, vui chơi giải trí...) phải dùng hóa đơn điện tử qua máy tính tiền kết nối với cơ quan thuế. Thay vì nộp thuế khoán, theo Phó cục trưởng Cục Thuế (Bộ Tài chính), tỷ suất thuế phải nộp không thay đổi, chỉ khác là các hộ sẽ phải kê khai và khai trên doanh thu thực tế. Cùng với đó, người bán hàng sẽ phải nộp thuế VAT và thu nhập cá nhân nếu có doanh thu từ 100 triệu đồng một năm. Số thuế được cơ quan quản lý tính trên tổng doanh thu, tỷ lệ thuế VAT hàng hóa, dịch vụ và thu nhập cá nhân, với từng hoạt động kinh doanh."
+    },
+    {
+        "id":  "news-19",
+        "image":  "images/Mar_chotdononline.png",
+        "title":  "13 Tháng 3 : Tham gia 'chốt đơn hàng online' người phụ nữ bị lừa gần 5 tỷ đồng",
+        "text":  "Một người phụ nữ ở Hà Nội bị lừa số tiền gần 5 tỷ đồng khi tham gia làm cộng tác viên chốt đơn hàng online. Người phụ nữ trình bày, trước đây có quen một người đàn ông ở TPHCM. Đầu tháng 3/2025, người này rủ chị tham gia đầu tư qua mạng xã hội dưới hình thức chốt đơn hàng để hưởng hoa hồng. Sau đó, chị H. đồng ý đăng ký theo đường link để làm nhiệm vụ chốt đơn hàng và đã chuyển gần 5 tỷ đồng để làm nhiệm vụ. Tuy nhiên, sau đó người phụ nữ không rút được tiền ra. Qua vụ việc, cơ quan công an đề nghị người dân cảnh giác và tuyên truyền đến người thân, bạn bè về thủ đoạn trên, tránh mắc bẫy của đối tượng xấu. "
+    },
+    {
+        "id":  "news-20",
+        "image":  "images/Mar_PhaoViruss.png",
+        "title":  "Tháng 3 : Ngọc Kem tố cáo bạn trai cũ ViruSs ngoại tình, không chung thủy trong mối quan hệ gần 1 năm, dẫn đến chia tay.",
+        "text":  "Vụ việc trở nên căng thẳng khi Pháo (một người có liên quan, có thể là người thứ 3 hoặc người quen của Ngọc Kem) livestream và bật khóc, phản ứng trước lời giải thích của ViruSs, trong khi ViruSs giải thích cách anh xử lý chuyện tình cảm và mối quan hệ phức tạp với Ngọc Kem, gây bão mạng xã hội với hàng trăm ngàn người xem và nhiều nhân vật khác (như Emma Nhất Khanh, Bọt Iu) cũng bị cuốn vào cuộc, xoay quanh sự thiếu minh bạch và mâu thuẫn trong cách hành xử của ViruSs. "
+    },
+    {
+        "id":  "news-21",
+        "image":  "images/May_A50.png",
+        "title":  "1 Tháng 5 : Khép lại hành trình A50: Người dân gửi thư tay, bày tỏ lời cảm ơn đến các chiến sĩ",
+        "text":  " Trong không khí thiêng liêng và hào hùng của ngày 30/4 lịch sử, Đại lễ kỷ niệm 50 năm Giải phóng miền Nam, thống nhất đất nước đã diễn ra tại TP.HCM với những hình ảnh xúc động và đầy tự hào. Đối với các chiến sĩ tham gia Chiến dịch A50, buổi lễ không chỉ là đích đến của 5 tháng nỗ lực luyện tập và cống hiến, mà còn là khoảnh khắc khắc mãi ghi dấu trong tim khi được bước đi trong vòng tay nhân dân. Với các chiến sĩ tham gia A50, buổi lễ chính thức không chỉ là giây phút lịch sử, mà còn là cái kết đầy cảm xúc cho hành trình 5 tháng miệt mài tập luyện và cống hiến."
+    },
+    {
+        "id":  "news-22",
+        "image":  "images/May_suathuocgia.jpg",
+        "title":  "3 Tháng 5 : Thủ tướng thúc điều tra, xử lý nghiêm việc buôn bán thuốc giả, sữa giả",
+        "text":  "Thủ tướng Phạm Minh Chính yêu cầu các bộ ngành kiểm tra, xử lý nghiêm và đẩy nhanh tiến độ điều tra hoạt động sản xuất, buôn bán thuốc chữa bệnh giả, sữa giả, thực phẩm bảo vệ sức khỏe giả. Ngày 2/5, nội dung trên được Thủ tướng nêu trong công điện gửi các Bộ trưởng Công an, Quốc phòng, Y tế, Công thương, Tài chính, Văn hóa, Thể thao và Du lịch; Chủ tịch UBND các tỉnh thành. Thời gian qua cơ quan chức năng liên tiếp phát hiện các vụ sản xuất, buôn bán thuốc chữa bệnh giả, sữa giả và thực phẩm bảo vệ sức khỏe giả với quy mô lớn, hoạt động thời gian dài gây bức xúc trong nhân dân. "
+    },
+    {
+        "id":  "news-23",
+        "image":  "images/Nov_Mailisa.png",
+        "title":  "21 Tháng 11 : Vợ chồng chủ Thẩm mỹ viện Mailisa bị bắt",
+        "text":  "Bà Phan Thị Mai (chủ chuỗi thẩm mỹ viện Mailisa) và chồng là ông Hoàng Kim Khánh cùng nhiều đồng phạm đã bị Bộ Công an khởi tố, bắt tạm giam vì tội buôn lậu mỹ phẩm, nhập hàng giá rẻ từ Trung Quốc, giả mạo nguồn gốc thành Hong Kong để bán giá cao, thu lời hàng nghìn tỷ đồng. Vụ việc liên quan đến việc nhập khẩu mỹ phẩm không rõ nguồn gốc, chất lượng kém, không đủ điều kiện lưu hành, bị phát hiện sau quá trình điều tra dài hơi. "
+    },
+    {
+        "id":  "news-24",
+        "image":  "images/Nov_PhoAnhHai.jpg",
+        "title":  "5 Tháng 11 : Nam sinh Bách khoa gây sốt với game 'Phở anh Hai'",
+        "text":  "Ý tưởng ban đầu của Tùng là phát triển một game có văn hóa thuần Việt, gần gũi với mọi người. Tùng chọn cốt truyện gắn với phở - món ăn nổi tiếng của Việt Nam. Bối cảnh ở Đan Phượng, quê hương của mình. Nhân vật chú chó tên Cậu Vàng lấy cảm hứng từ tác phẩm Lão Hạc của nhà văn Nam Cao. Nhân vật anh Hai được Tùng gây dựng sau khi xem những phim hành động như John Wick hay Phi vụ thế kỷ, rồi kết hợp với các tình tiết ở phim hình sự của Việt Nam để hình thành nên cốt truyện. 'Có người chia sẻ họ nghĩ làm game phức tạp, cần có đội ngũ làm cùng và đẩy mạnh truyền thông. Nhưng sau Phở anh Hai, họ được truyền cảm hứng để bắt đầu một mình giống em', Tùng kể."
+    },
+    {
+        "id":  "news-25",
+        "image":  "images/Oct_CongUocHaNoi.jpg",
+        "title":  "25 Tháng 10: Tự hào 'Công ước Hà Nội'",
+        "text":  "Công ước Hà Nội được ký tại Việt Nam là dấu mốc đáng tự hào, thể hiện sự trân trọng, ghi nhận của cộng đồng quốc tế đối với những đóng góp của Việt Nam trong giải quyết những vấn đề có tính chất toàn cầu, hướng đến một tương lai ổn định, an toàn và phát triển bền vững. Công ước Hà Nội là khuôn khổ pháp lý toàn cầu đầu tiên của Liên Hợp Quốc về chống tội phạm mạng, được mở ký tại Hà Nội vào tháng 10/2025, thiết lập quy tắc chung cho hình sự hóa các hành vi tấn công mạng, tăng cường hợp tác quốc tế, và bảo vệ quyền con người"
+    },
+    {
+        "id":  "news-26",
+        "image":  "images/Oct_SharkBinh.jpg",
+        "title":  "10 Tháng 10 : Khởi tố vụ án, khởi tố bị can đối với Shark Bình",
+        "text":  "Công an TP. Hà Nội cho biết, ngày 10/10, Cơ quan Cảnh sát điều tra Công an Thành phố đã ra Quyết định khởi tố vụ án, khởi tố bị can đối với Nguyễn Hòa Bình và 9 đối tượng khác về tội danh Lừa đảo chiếm đoạt tài sản quy định tại Điều 174 Bộ luật Hình sự và tội danh Vi phạm quy định về kế toán gây hậu quả nghiêm trọng quy định tại Điều 221 Bộ luật Hình sự."
+    },
+    {
+        "id":  "news-27",
+        "image":  "images/Sep_A80.jpg",
+        "title":  "2 Tháng 9 : LỄ DIỄU BINH, DIỄU HÀNH CẤP QUỐC GIA KỶ NIỆM 80 NĂM QUỐC KHÁNH",
+        "text":  " Sáng 2/9, tại Quảng trường Ba Đình lịch sử, Ban Chấp hành Trung ương Đảng, Quốc hội, Chủ tịch nước, Chính phủ, Ủy ban Trung ương Mặt trận Tổ quốc Việt Nam và thành phố Hà Nội tổ chức trọng thể Lễ Kỷ niệm 80 năm Cách mạng tháng Tám thành công (19/8/1945 - 19/8/2025) và Quốc khánh nước Cộng hòa xã hội chủ nghĩa Việt Nam (02/9/1945 - 02/9/2025). "
+    },
+    {
+        "id":  "news-28",
+        "image":  "images/Sep_HanoiLut.jpg",
+        "title":  "30 Tháng 9 : Danh sách 65 điểm úng ngập do mưa lớn tại Hà Nội",
+        "text":  "Do ảnh hưởng của mưa lớn, trên địa bàn TP Hà Nội đã xuất hiện 65 điểm úng ngập. Có thể kể đến như đường Hoàng Quốc Việt (đoạn qua Trường Đại học Điện Lực), đường Lê Đức Thọ (đoạn trước Sân vận động quốc gia Mỹ Đình), ngã tư Phan Bội Châu - Lý Thường Kiệt, đoạn giao Nguyễn Trường Tộ - Phan Huy Ích, đường Vương Thừa Vũ, phố Minh Khai (đoạn chân cầu Vĩnh Tuy)... "
+    },
+    {
+        "id":  "news-29",
+        "image":  "images/Sep_Tang100k.png",
+        "title":  "2 Tháng 9 : Tặng 100.000 đồng/người cho toàn dân ăn Tết Độc lập",
+        "text":  "Trong không khí cả nước tưng bừng phấn khởi chào mừng kỷ niệm 80 năm Cách mạng Tháng Tám và Quốc khánh 2/9, để tiếp tục thể hiện sự quan tâm sâu sắc của Đảng và Nhà nước đối với toàn thể nhân dân, triển khai ý kiến chỉ đạo của đồng chí Tổng Bí thư Tô Lâm, Đảng ủy Chính phủ đã trình Bộ Chính trị về việc tổ chức tặng quà cho người dân nhân dịp kỷ niệm 80 năm Cách mạng Tháng Tám và Quốc khánh 2/9. "
+    }
+]
